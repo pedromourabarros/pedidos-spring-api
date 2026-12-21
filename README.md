@@ -1,4 +1,4 @@
-# API de Pedidos - Checkpoint 1
+# Pedidos · API REST com Java 17 e Spring Boot
 
 API REST desenvolvida com Spring Boot para gerenciamento de pedidos.
 
@@ -57,8 +57,7 @@ mvn spring-boot:run
 O projeto utiliza o H2 Database em memória. O console H2 está disponível em:
 - URL: `http://localhost:8080/h2-console`
 - JDBC URL: `jdbc:h2:mem:pedidosdb`
-- Usuário: `sa`
-- Senha: `password`
+Use as configurações do banco local para acessar o console.
 
 ## Validações
 
